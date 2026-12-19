@@ -18,6 +18,70 @@
 @media(max-width:650px){.topline{display:none}.nav{height:64px}.brand{min-width:0}.brand-name{font-size:11px}.logo{width:37px;height:37px}.links,.nav-actions .ghost{display:none}.menu{display:block}.hero,.hero-inner{min-height:530px}.hero-bg{background-image:linear-gradient(90deg,#080a0de8,#080a0d8c 65%,#080a0d55),linear-gradient(0deg,#090c10 0%,transparent 45%),url('https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1200&q=85');background-position:center;background-size:cover}.hero-copy{width:100%;padding:45px 0 115px}.hero h1{font-size:40px;line-height:1.4}.hero p{max-width:330px;font-size:10px}.hero-tag{bottom:95px;left:0}.hero-note{gap:11px}.search-shell{margin-top:-62px}.search-panel{padding:13px;border-radius:8px}.search-tabs{margin-bottom:11px}.search-grid{grid-template-columns:1fr 1fr;gap:8px}.search-btn{grid-column:span 2}.field select,.field input{height:40px}.search-foot{grid-template-columns:1fr 1fr;gap:12px}.mini-feature{justify-content:flex-start}.brand-band{padding:12px 9px;margin-top:14px}.brand-band-title{width:100%;text-align:center}.brand-list{gap:2px;flex-wrap:wrap}.brand-chip{padding:7px 6px;font-size:9px}.brand-chip small{font-size:6px}.section{padding:52px 0}.section h2{font-size:21px}.section-head{align-items:start;gap:10px}.service-grid,.how-grid{grid-template-columns:1fr}.service-card{min-height:0;padding:17px}.stats-row{grid-template-columns:1fr;gap:8px}.stat-card{padding:13px}.footer-row{align-items:flex-start;flex-direction:column}.footer-links{gap:13px}.copyright{flex-direction:column;gap:7px}.form-grid{grid-template-columns:1fr}.hero-buttons .btn{padding:12px 14px}}
 @media(max-width:380px){.hero h1{font-size:34px}.hero-note{font-size:8px}.search-grid{grid-template-columns:1fr}.search-btn{grid-column:auto}.brand-chip{font-size:8px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+/* Responsive correction: compact laptop/tablet widths and touch-first phones */
+@media (max-width: 900px) {
+  .wrap{width:min(100% - 32px,720px)}
+  .links{display:none}
+  .nav-actions .ghost{display:none}
+  .menu{display:block}
+  .hero,.hero-inner{min-height:520px}
+  .hero-bg{background-position:58% center;background-image:linear-gradient(90deg,#090c10f2 0%,#090c10d9 42%,#090c1066 100%),linear-gradient(0deg,#090c10 0%,transparent 45%),url('https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1400&q=88')}
+  .hero-copy{width:min(100%,520px);padding:48px 0 110px}
+  .hero-tag{display:none}
+  .search-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .search-btn{grid-column:1/-1}
+  .brand-band{flex-wrap:wrap}
+  .brand-band-title{width:100%;text-align:center}
+  .brand-list{order:2;flex-basis:100%;flex-wrap:wrap}
+  .brand-next{display:none}
+}
+@media (max-width: 520px) {
+  .wrap{width:calc(100% - 28px)}
+  .nav{height:60px;gap:8px}
+  .brand{gap:7px}
+  .brand-name{font-size:10px}
+  .brand-name small{font-size:6px;letter-spacing:1.2px}
+  .nav-actions .red{padding:9px 11px;font-size:9px}
+  .menu{padding:7px 9px}
+  .hero,.hero-inner{min-height:480px}
+  .hero-bg{background-position:60% center;background-image:linear-gradient(90deg,#090c10f5 0%,#090c10df 55%,#090c1080 100%),linear-gradient(0deg,#090c10 0%,transparent 48%),url('https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1000&q=85')}
+  .hero-copy{padding:42px 0 95px}
+  .hero h1{font-size:clamp(34px,9vw,43px);line-height:1.42;letter-spacing:-.7px;margin:17px 0 10px}
+  .hero p{font-size:10px;line-height:2.15;max-width:330px}
+  .hero-buttons{gap:8px;margin-top:19px}
+  .hero-buttons .btn{font-size:9px;padding:11px 12px}
+  .hero-note{margin-top:20px;gap:9px;flex-wrap:wrap;font-size:8px}
+  .hero-note b{font-size:10px}
+  .search-shell{margin-top:-48px}
+  .search-panel{padding:12px}
+  .search-tabs{gap:3px;overflow-x:auto;white-space:nowrap}
+  .tab{font-size:8px;padding:8px 9px}
+  .search-grid{grid-template-columns:1fr 1fr;gap:8px}
+  .field label{font-size:8px}
+  .field select,.field input{height:39px;font-size:9px;padding:0 7px;min-width:0}
+  .search-btn{grid-column:1/-1}
+  .search-foot{grid-template-columns:1fr 1fr;gap:11px}
+  .mini-feature{font-size:7px;gap:6px}
+  .mini-feature b{font-size:9px}
+  .mini-icon{width:25px;height:25px;flex:none}
+  .brand-band{margin-top:12px;padding:10px 7px}
+  .brand-list{gap:3px;justify-content:center}
+  .brand-chip{font-size:8px;padding:7px 6px}
+  .brand-chip small{font-size:6px}
+  .section{padding:44px 0}
+  .section-head{align-items:flex-start}
+  .section h2{font-size:19px;line-height:1.7}
+  .section-head p{font-size:9px;line-height:1.9}
+  .section-head>.btn{font-size:8px;padding:9px}
+  .listing-empty{padding:20px 14px;min-height:190px}
+  .service-grid,.how-grid{grid-template-columns:1fr}
+  .service-card{min-height:0}
+  .stats-row{grid-template-columns:1fr}
+  .footer-row{align-items:flex-start;flex-direction:column}
+  .footer-links{gap:12px}
+}
+
 </style></head><body>
 <div class="topline"><div class="wrap"><span>بازار تخصصی خرید و فروش خودرو</span><strong>انتخاب دقیق‌تر؛ معامله آگاهانه‌تر</strong></div></div>
 <header class="header"><div class="wrap nav"><a class="brand" href="#home"><span class="logo">EP</span><span class="brand-name">E-COMMERCE PRO<small>SMART CAR MARKETPLACE</small></span></a><nav class="links"><a class="active" href="#home">خانه</a><a href="#cars">خودروها</a><a href="#services">خدمات</a><a href="#how">راهنمای خرید</a><a href="#about">درباره ما</a></nav><div class="nav-actions"><span class="phone"><span>●</span> ۰۲۱-۱۲۳۴۵۶۷۸</span><button class="btn ghost" onclick="notify('ورود کاربران در نسخه نمایشی فعال نیست.')">ورود / ثبت‌نام</button><button class="btn red" onclick="openModal()">＋ ثبت آگهی</button><button class="menu" onclick="toggleMenu()">☰</button></div></div><div class="mobile" id="mobile"><a href="#home">خانه</a><a href="#cars">خودروها</a><a href="#services">خدمات</a><a href="#how">راهنمای خرید</a><a href="#about">درباره ما</a></div></header>
